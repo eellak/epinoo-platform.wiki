@@ -8,7 +8,8 @@
 * template.fb-app.php: template που περιλαμβάνει τον κώδικα του facebook app
 * template.map.php: εμφανίζει μια σελίδα με ενσωματωμένο το epinoo-fb-map plugin
  
-Εγκατάσταση
+**Εγκατάσταση**
+
 * Αντιγράψτε τα δύο templates στον κεντρικό φάκελο του θέματος
 * Είσοδος στη διαχείριση του WordPress
 * Εγκαταστήστε τα plugins: CE WP-Menu και Super RSS Reader
