@@ -12,4 +12,4 @@
 
 Μετά την εγκατάσταση του Big Blue Button θα πρέπει γίνουν οι παρακάτω ρυθμίσεις στο BigBlueButtonBN plugin. Στα server url θα πρέπει να ορίσετε το url του bbb σύμφωνα με τις οδηγίες, καθώς και το Shared secret (για περισσότερες πληροφορίες δείτε εδώ: http://docs.bigbluebutton.org/install/bbb-conf.html#secret ).
 
-![](blob:https%3A//drive.google.com/f9b0415f-00d1-43c2-818f-cb6c9777a8e1)
+![](https%3A//drive.google.com/f9b0415f-00d1-43c2-818f-cb6c9777a8e1)
