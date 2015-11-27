@@ -1,0 +1,1 @@
+Τοποθετήστε μια κενή βάσεων δεδομένων MySQL. Δείτε το αρχείο mysql.pp ( https://github.com/eellak/epinoo-installation-scripts/blob/master/mysql.pp ) για περισσότερες λεπτομέριες.
