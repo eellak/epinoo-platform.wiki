@@ -1,0 +1,19 @@
+Τοποθέτηση μιας ιστοσελίδας Epinoo WordPress στο web server. Κάτεβάστε ένα snaphost του wordpress και εγκαταστήστε το σε ένα κατάλληλο vhost ώστε να δημιουργηθεί το wp-config.php για την εγκατάσταση. Δείτε wordpress.pp για περισσότερες λεπτομέρειες ( https://github.com/eellak/epinoo-installation-scripts/blob/master/wordpress.pp ). Ο χρήστης μπορεί να χρειαστεί να εγκαταστήσει και άλλες επεκτάσεις – plugins στο wordpress.
+Σημείωση: Η παράμετρος FACTER_MOODLE πρέπει να καθοριστεί, αφού o apache εξαρτάται από αυτό. Θα πρέπει να καθοριστεί στη συνέχεια.
+
+Παράδειγμα:
+
+`make wordpress FACTER_WORDPRESS=wp.example.com FACTER_MOODLE=moodle.example.com FACTER_DEFAULT_IP=1.2.3.4`
+
+Αφού ολοκληρωθεί η αρχική εγκατάσταση, επισκεφτείτε το url του wordpress σας όπου παρέχει κάποιες τελικές λεπτομέρειες για την εγκατάσταση.
+
+Επιπρόσθετα θα πρέπει να εγκατασταθούν και τα plugins:
+* Cassava: A WordPress CAS Server
+* BuddyPress
+* CE WP-Menu per Page
+* GEO my WP
+* OSM: http://wp-osm-plugin.hanblog.net/
+* rtMedia for WordPress, BuddyPress and bbPress
+* Shibboleth
+* Super RSS Reader
+* Widget Shortcode
