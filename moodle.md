@@ -11,3 +11,4 @@
 * moodle CAS server (SSO) with user-attribute release: https://github.com/middlebury/Moodle-auth_casattras
 
 Μετά την εγκατάσταση του Big Blue Button θα πρέπει γίνουν οι παρακάτω ρυθμίσεις στο BigBlueButtonBN plugin. Στα server url θα πρέπει να ορίσετε το url του bbb σύμφωνα με τις οδηγίες, καθώς και το Shared secret (για περισσότερες πληροφορίες δείτε εδώ: http://docs.bigbluebutton.org/install/bbb-conf.html#secret ).
+
