@@ -8,12 +8,12 @@
 Αφού ολοκληρωθεί η αρχική εγκατάσταση, επισκεφτείτε το url του wordpress σας όπου παρέχει κάποιες τελικές λεπτομέρειες για την εγκατάσταση.
 
 Επιπρόσθετα θα πρέπει να εγκατασταθούν και τα plugins:
-* Cassava: A WordPress CAS Server
-* BuddyPress
-* CE WP-Menu per Page
-* GEO my WP
+* Cassava: A WordPress CAS Server: https://wordpress.org/plugins/wp-cas-server/
+* BuddyPress: https://wordpress.org/plugins/buddypress/
+* CE WP-Menu per Page: https://wordpress.org/plugins/ce-wp-menu-per-page/
+* GEO my WP: https://wordpress.org/plugins/geo-my-wp/
 * OSM: http://wp-osm-plugin.hanblog.net/
-* rtMedia for WordPress, BuddyPress and bbPress
-* Shibboleth
-* Super RSS Reader
-* Widget Shortcode
+* rtMedia for WordPress, BuddyPress and bbPress: https://wordpress.org/plugins/buddypress-media/
+* Shibboleth: https://wordpress.org/plugins/shibboleth/
+* Super RSS Reader: https://wordpress.org/plugins/super-rss-reader/
+* Widget Shortcode: https://wordpress.org/plugins/widget-shortcode/
