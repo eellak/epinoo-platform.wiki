@@ -1,6 +1,6 @@
 **Περιγραφή**
 
-To plugin Moodle Courses View προσθέτει τη δυνατότητα προβολής μαθημάτων και κατηγοριών από το Moodle στο Wordpress. Αυτή η λειτουργία προσφέρεται τόσο μέσω ενός widget όσο και ενός shortcode.
+To plugin Moodle Courses View προσθέτει τη δυνατότητα προβολής μαθημάτων και κατηγοριών από το Moodle στο Wordpress. Αυτή η λειτουργία προσφέρεται τόσο μέσω ενός widget όσο και ενός shortcode. Μπορείτε να το κατεβάσετε από το αποθετήριο: https://github.com/eellak/wp-moodle-lessons-api/tree/master/moodle-courses-view
  
 **Εγκατάσταση**
 * Ενεργοποιήστε τα web services στο Moodle
