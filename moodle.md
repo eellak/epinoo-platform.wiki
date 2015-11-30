@@ -6,8 +6,6 @@
 
 `Make moodle FACTER_WORDPRESS=wp.example.com FACTER_MOODLE=moodle.example.com FACTER_DEFAULT_IP=1.2.3.4`
 
-Δεν θα χρειαστεί να κάνετε λήψη της πλατφόρμας από το σχετικό αποθετήριο (https://download.moodle.org/), καθώς η εγκατάσταση γίνεται αυτοματοποιημένα.
-
 Επίσης θα πρέπει να γίνει εγκατάσταση των plugins: 
 * BigBlueButtonBN: https://moodle.org/plugins/view/mod_bigbluebuttonbn
 * moodle CAS server (SSO) with user-attribute release: https://github.com/middlebury/Moodle-auth_casattras
