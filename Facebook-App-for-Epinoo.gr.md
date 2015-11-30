@@ -10,6 +10,8 @@
  
 **Εγκατάσταση**
 
+Κατεβάστε το από το αποθετήριο https://github.com/eellak/facebook-cbp-app,
+
 * Αντιγράψτε τα δύο templates στον κεντρικό φάκελο του θέματος
 * Είσοδος στη διαχείριση του WordPress
 * Εγκαταστήστε τα plugins: CE WP-Menu και Super RSS Reader
