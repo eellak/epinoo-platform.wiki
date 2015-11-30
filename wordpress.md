@@ -5,6 +5,8 @@
 
 `make wordpress FACTER_WORDPRESS=wp.example.com FACTER_MOODLE=moodle.example.com FACTER_DEFAULT_IP=1.2.3.4`
 
+Δεν θα χρειαστεί να κάνετε λήψη της πλατφόρμας από το σχετικό αποθετήριο (https://wordpress.org/download/), καθώς η εγκατάσταση γίνεται αυτοματοποιημένα.
+
 Αφού ολοκληρωθεί η αρχική εγκατάσταση, επισκεφτείτε το url του wordpress σας όπου παρέχει κάποιες τελικές λεπτομέρειες για την εγκατάσταση.
 
 Επιπρόσθετα θα πρέπει να εγκατασταθούν και τα plugins:
