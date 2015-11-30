@@ -12,3 +12,5 @@
 
 Μετά την εγκατάσταση του Big Blue Button θα πρέπει γίνουν οι παρακάτω ρυθμίσεις στο BigBlueButtonBN plugin. Στα server url θα πρέπει να ορίσετε το url του bbb σύμφωνα με τις οδηγίες, καθώς και το Shared secret (για περισσότερες πληροφορίες δείτε εδώ: http://docs.bigbluebutton.org/install/bbb-conf.html#secret ).
 
+Εάν θέλετε να προσαρμόσετε το theme του moodle σύμφωνα με τις ανάγκες σας καθώς και να προσθέσετε μενού με συνδέσμους στις υπόλοιπες πλατφόρμες μπορείτε να κατεβάσετε τα αρχεία από το αποθετήριο https://github.com/eellak/epinoo-moodle-customisation και να τα προσθέσετε στα αρχεία του moodle.
+
