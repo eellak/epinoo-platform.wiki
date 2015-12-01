@@ -2,7 +2,7 @@
 
 Το εργαλείο συγχρονίζει βίντεο με διαφάνειες και οθόνες (screenshots) από τον υπολογιστή του παρουσιαστή (MS Windows, Android) και διαθέτει το τελικό αποτέλεσμα μέσω του Internet. Το αποτέλεσμα μπορεί να διατεθεί και σαν link σε οποιαδήποτε σελίδα web (MyCourses, moodle, websites εργαστηρίων κλπ.).
 
-Παίξτε το demo του SeLCont στο:
+Δείτε το demo του SeLCont στο:
 http://webvm.netmode.ntua.gr/courses/?lectures=introduction-to-selcont 
 
 Η συγχρονισμένη παρουσίαση καλείται από οποιονδήποτε browser σε laptop, desktop, tablet, smart phone του τελικού χρήστη (σπουδαστή) και το αποθηκευμένο υλικό (ppt’s με ή χωρίς annotations, Internet screenshots κλπ.) προβάλλεται σε διαμορφωμένη σελίδα web.  Στην ίδια σελίδα εμφανίζεται σε ξεχωριστό πλαίσιο το  συγχρονισμένο online video-audio  (αποθηκευμένο στο YouTube). 
