@@ -1,6 +1,6 @@
 ### Συγχρονισμένο Υλικό Διαλέξεων στο Internet - Εργαλείο Καταγραφής SeLCont από Εργαστήριο NETMODE
 
-Το εργαλείο συγχρονίζει βίντεο με διαφάνειες και οθόνες (screenshots) από τον υπολογιστή του παρουσιαστή (MS Windows, Android) και διαθέτει το τελικό αποτέλεσμα μέσω του Internet. Το αποτέλεσμα μπορεί να διατεθεί και σαν link σε οποιαδήποτε σελίδα web (MyCourses, moodle, websites εργαστηρίων κλπ.).
+Το SeLCont είναι wordpress plugin που συγχρονίζει βίντεο με διαφάνειες και οθόνες (screenshots) από τον υπολογιστή του παρουσιαστή (MS Windows, Android) και διαθέτει το τελικό αποτέλεσμα μέσω του Internet. Το αποτέλεσμα μπορεί να διατεθεί και σαν link σε οποιαδήποτε σελίδα web (MyCourses, moodle, websites εργαστηρίων κλπ.).
 
 Δείτε το demo του SeLCont στο:
 http://webvm.netmode.ntua.gr/courses/?lectures=introduction-to-selcont 
@@ -18,6 +18,8 @@ http://webvm.netmode.ntua.gr/courses/?lectures=introduction-to-selcont
 Περισσότερες πληροφορίες καθώς και για λήψη μπορείτε να δείτε στα αποθετήρια: 
 * https://github.com/netmode/selcont
 * https://github.com/eellak/SeLCont
+
+Για να εγκαταστήσετε το plugin, κάνετε λήψη από το αποθετήριο https://github.com/netmode/selcont και αντιγράφετε το φάκελο plugin (μπορείτε να τον μετονομάσετε σε selcont) στο φάκελο εγκατάστασης του wordpress wp-content > plugins. Στη συνέχεια το ενεργοποιείτε από την ενότητα plugins του διαχειριστικού του wordpress. Με την ενεργοποίηση θα υπάρχει μία νέα ενότητα με την ονομασία "Lectures", από εκεί μπορείτε να εισάγετε βίντεο, διαφάνειες, περιγραφή της διάλεξης, τα timestamps που θα εναλλάσσονται οι διαφάνειες, κα.
 
 Το Εργαστήριο Διαχείρισης και Βέλτιστου Σχεδιασμού Δικτύων Τηλεματικής (NETMODE)  της Σχολής Ηλεκτρολόγων Μηχ. & Μηχ. Υπολογιστών του Ε.Μ.Π. υλοποίησε το εργαλείο SeLCont (Synchronized eLearning Content) για την καταγραφή και αναπαραγωγή διαλέξεων μέσα από αίθουσες διδασκαλίας με ελάχιστες απαιτήσεις εξοπλισμού (απλή camera και laptop/tablet).
 
